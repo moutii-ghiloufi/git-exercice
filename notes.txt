@@ -1,2 +1,3 @@
 "fichier1" 
 "Deuxieme ligne ajoutee" 
+ligne ecrit depuis feature-test
